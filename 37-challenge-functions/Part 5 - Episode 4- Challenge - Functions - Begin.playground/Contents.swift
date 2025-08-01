@@ -6,12 +6,26 @@
  2. Change the declaration of `printFullName` to have no argument label for either parameter.
 */
 
+func printFullName( firstName : String, lastName : String) {
+  print("\(firstName) \(lastName)")
+}
+
+func printFullName( _ firstName : String, _ lastName : String) {
+  print("\(firstName) \(lastName)")
+}
+
+printFullName(firstName: "Chris", lastName: "Martin")
+printFullName("Chris", "Martin")
 
 
 /*:
 ## Challenge 2
  Write a function named `calculateFullName` that returns the full name as a string. Use it to store your own full name in a constant.
 */
+func calculateFullName(_ firstName:String, _ lastName : String) -> String {
+    return firstName+" "+lastName
+}
 
+let fullName = calculateFullName("Chris", "Martin")
 
 

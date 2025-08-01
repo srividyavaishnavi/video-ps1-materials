@@ -10,8 +10,10 @@
  On the next line, use a ternary conditional operator to set the value of `dogName` to `nil` if `hasAllergies` is `true`, and to `"Mango"` otherwise.
  */
 
-// TODO: Write solution here
 let hasAllergies = true
+var dogName:String?
+
+dogName = hasAllergies ? nil : "Mango"
 
 /*:
  ## Challenge 2
@@ -21,9 +23,9 @@ let hasAllergies = true
  Place your mouse over the constant name and use **Option-Click** to check the type of `parsedInt`. Why is `parsedInt` an optional here?
  */
 
-// TODO: Write solution here
+let parsedInt = Int("10")
 
-
+//parsedInt is Optional since the value of converting a string that cannot be parsed is nil
 /*:
  ## Challenge 3
  
@@ -33,5 +35,6 @@ let hasAllergies = true
  
  */
 
-// TODO: Write solution here
+let newParsedInt = Int("cat")
 
+// the value of newParsedInt will be nil, since the string cat cannot be converted to an Integer value

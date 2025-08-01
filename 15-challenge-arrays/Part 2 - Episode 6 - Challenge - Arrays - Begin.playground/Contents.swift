@@ -13,9 +13,17 @@
 
 var players = ["Alice", "Bob", "Dan", "Eli", "Frank"]
 
-// TODO: Write solution here
+// (a) The count of elements in the array
+print(players.count)
 
+// (b) Whether or not the array contains the String value "Charles"
+print(players.contains("Charles"))
 
+// (c) The first element in the array
+print(players.first!)
+
+// d) The last element in the array
+print(players.last!)
 /*:
  ## Challenge 2
  
@@ -25,14 +33,17 @@ var players = ["Alice", "Bob", "Dan", "Eli", "Frank"]
  (b) Add Gloria and Hermione at the end of the array in a single line of code.
  */
 
-// TODO: Write solution here
+// (a) Insert Charles at index 2 in the array.
+players.insert("Charles", at: 2)
 
+players += ["Gloria", "Hermoine"]
 
+print(players)
 /*:
  ## Challenge 3
  
  Create another new constant array named `teamOne` that consists of the last four members of the `players` array; that would be the range of elements from 4...7
  */
 
-// TODO: Write solution here
-
+let teamOne = Array(players[4...7])
+print(teamOne)

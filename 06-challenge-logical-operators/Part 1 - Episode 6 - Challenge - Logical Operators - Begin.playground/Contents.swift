@@ -11,6 +11,15 @@
 // TODO: Write solution here
 let myAge = 42
 
+let teenagerStartAge = 13
+let teenagerEndAge = 19
+
+if myAge >= teenagerStartAge && myAge <= teenagerEndAge {
+  print("Teenager")
+} else {
+  print("Not a teenager")
+}
+
 /*:
  ## Challenge 2
  Create a constant named `teenagerName`, and use a ternary conditional operator to set the value of `teenagerName` to your own name as a string if the value of `myAge`, declared above, is greater than or equal to 13, but less than or equal to 19, and to set the value of `teenagerName` to `"Not me!"` if the value is outside that range.
@@ -20,3 +29,5 @@ let myAge = 42
 
 // TODO: Write solution here
 
+let teenagerName = myAge >= teenagerStartAge && myAge <= teenagerEndAge ? "Vidya" : "Not me!"
+print(teenagerName)

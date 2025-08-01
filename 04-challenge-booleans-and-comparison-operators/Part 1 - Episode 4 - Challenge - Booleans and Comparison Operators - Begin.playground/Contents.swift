@@ -10,6 +10,12 @@
 
 // TODO: Write solution here
 
+let myAge = 25;
+
+let legalVotingAge = 18;
+
+let isVotingAge = myAge >= legalVotingAge;
+
 
 /*:
  ## Challenge 2
@@ -23,6 +29,12 @@
 
 // TODO: Write solution here
 
+let student:String = "Vidya";
+
+let author:String = "Matt Galloway";
+
+let authorIsStudent = student == author;
+
 
 
 /*:
@@ -34,4 +46,6 @@
  */
 
 // TODO: Write solution here
+
+let studentBeforeAuthor = student < author;
 

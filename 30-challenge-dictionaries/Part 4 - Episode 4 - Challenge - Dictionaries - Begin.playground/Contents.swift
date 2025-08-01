@@ -14,8 +14,7 @@
  As part of the initialization, assign each of those keys a value that corresponds to your own personal information.
  
  */
-
-
+var information : [String : String] = ["name" : "Vidya", "profession" : "Software Engineer", "country" : "India", "city" : "Bangalore"]
 /*:
  
  ## Challenge 2
@@ -27,8 +26,10 @@
  - Add a `state` key to the dictionary and assign it the value `Ohio`
  
  */
-
-
+information["country"] = "USA"
+information.updateValue("Cleveland", forKey: "city")
+information["State"] = "Ohio"
+print(information)
 /*:
  
  ## Challenge 3
@@ -39,9 +40,8 @@
  - Remove the `state` key-value pair with a different strategy.
  
  */
-
-
-
+information.removeValue(forKey: "city")
+information["state"] = nil
 /*:
  
  ## Challenge 4
@@ -49,7 +49,9 @@
  Iterate over the remaining keys and values in the dictionary and print them out.
  
  */
-
+for (key, value) in information {
+  print("\(key) : \(value)")
+}
 
 
 

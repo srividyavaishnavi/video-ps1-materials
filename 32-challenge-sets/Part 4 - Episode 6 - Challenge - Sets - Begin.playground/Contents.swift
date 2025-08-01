@@ -36,7 +36,7 @@ animalPets.insert("🦉 Owl")
  
  */
 
-
+let combinedSet = mythicalPets.union(animalPets)
 
 /*:
  
@@ -45,7 +45,7 @@ animalPets.insert("🦉 Owl")
  Use the `.intersection()` method to find out which pets exist in both `mythicalPets` and `animalPets`. Print the resulting set to the console.
  
  */
-
+let intersectionSet = mythicalPets.intersection(animalPets)
 
 
 /*:
@@ -56,7 +56,7 @@ animalPets.insert("🦉 Owl")
  
  */
 
-
+let removedPet = animalPets.remove("🐶 Mango")
 /*:
  
  Challenge 4
@@ -67,4 +67,6 @@ animalPets.insert("🦉 Owl")
  
  */
 
+mythicalPets.formUnion(animalPets)
+print(mythicalPets)
 

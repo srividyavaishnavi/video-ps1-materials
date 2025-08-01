@@ -32,3 +32,30 @@
 //chris.getPassStatus()
 //------------------------------------------------
 
+
+class Student {
+  let name: String
+  var grade: Int
+  var pet: String?
+  
+  init(name: String, grade: Int, pet: String?) {
+    self.name = name
+    self.grade = grade
+    self.pet = pet
+  }
+  
+  func getPassStatus(lowestPass: Int = 50) -> Bool {
+    grade >= lowestPass
+  }
+  
+  func earnExtraCredit() {
+    self.grade += 10
+  }
+}
+
+let chris = Student(name: "Chris", grade: 40, pet: "Mango")
+print(chris.getPassStatus() ? "Pass" : "Not Pass")
+chris.getPassStatus()
+chris.earnExtraCredit()
+chris.getPassStatus()
+print(chris.getPassStatus() ? "Pass" : "Not Pass")

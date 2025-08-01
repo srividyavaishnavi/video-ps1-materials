@@ -13,9 +13,14 @@
  
  Explain why the final value of `count` and the value in the last line printed out are different.
  */
+var count = 0
 
+while count < 10 {
+  print("Counting up: \(count)")
+  count += 1
+}
 
-
+// since we are terminating condition is count should be < 10, the final value of count will be 10 when we stop iterating and the last line printed out is at 9
 
 /*:
  
@@ -31,10 +36,13 @@
  
  */
 
+repeat {
+  print("Counting down: \(count)")
+  count -= 1
+} while count > 0
 
 
-
-
+// Three different loop conditions are 1. count > 0 2. count >= 1 3. count != 0 (risky in case of a bug)
 /*:
  
  ## Challenge 3.
@@ -55,7 +63,14 @@
  
  Set the loop condition so that the repeat while loop finishes when the first 6 is rolled.
  */
+var rollCount = 0
+var roll = 0
 
+repeat {
+  roll = Int.random(in: 1...6)
+  rollCount += 1
+  print("Roll \(rollCount) gives you a \(roll)")
+} while roll != 6
 
 
 
